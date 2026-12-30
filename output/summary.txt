@@ -1,0 +1,243 @@
+
+
+MAIN INFORMATION ABOUT DATA
+
+ Timespan                              2020 : 2024 
+ Sources (Journals, Books, etc)        100 
+ Documents                             118 
+ Annual Growth Rate %                  105.3 
+ Document Average Age                  2.7 
+ Average citations per doc             32.22 
+ Average citations per year per doc    8.58 
+ References                            5011 
+ 
+DOCUMENT TYPES                     
+ article               29 
+ book chapter          6 
+ conference paper      68 
+ review                15 
+ 
+DOCUMENT CONTENTS
+ Keywords Plus (ID)                    765 
+ Author's Keywords (DE)                346 
+ 
+AUTHORS
+ Authors                               541 
+ Author Appearances                    556 
+ Authors of single-authored docs       6 
+ 
+AUTHORS COLLABORATION
+ Single-authored docs                  6 
+ Documents per Author                  0.218 
+ Co-Authors per Doc                    4.71 
+ International co-authorships %        19.49 
+ 
+
+Annual Scientific Production
+
+ Year    Articles
+    2020        4
+    2021        7
+    2022       10
+    2023       26
+    2024       71
+
+Annual Percentage Growth Rate 105.26 
+
+
+Most Productive Authors
+
+   Authors        Articles    Authors        Articles Fractionalized
+1  LEE S                 4 BRIGANTI G                          1.000
+2  SINGH S               3 GALLESE C                           1.000
+3  YANG D                3 HUANG L                             1.000
+4  AHMAD R               2 MATTIOLI M                          1.000
+5  GOODING P             2 MEHTA P                             1.000
+6  KIM S                 2 PAWAR D                             1.000
+7  LU Y                  2 PHANSALKAR S                        1.000
+8  PARK S                2 ZAFAR M                             1.000
+9  PAWAR D               2 SINGH S                             0.750
+10 PHANSALKAR S          2 GOODING P                           0.667
+11 SIEMON D              2 YANG D                              0.571
+12 ABD-ALRAZAQ A         1 AHMAD R                             0.500
+13 ABDEL-RAHEM RA        1 AL-KHALIFA H                        0.500
+14 ABDULLAH S            1 ALESSA A                            0.500
+15 ABILASH K             1 BHATTACHARYA S                      0.500
+16 ABURUB F              1 BOTEZATU MA                         0.500
+17 ADHITHYA B            1 CHAURASIA S                         0.500
+18 AFRA DIN              1 DAMIJ N                             0.500
+19 AHMED A               1 DAS S                               0.500
+20 AHMED K               1 DE ARRIBA-PÉREZ F                   0.500
+
+
+Top manuscripts per citations
+
+                                                                                  Paper         
+1  BOUCHER EM, 2021, EXPERT REV MED DEVICES                                                     
+2  GUO Z, 2024, JMIR MENT HEAL                                                                  
+3  COGHLAN S, 2023, DIGIT HEALTH                                                                
+4  SAEIDNIA HR, 2024, SOC SCI                                                                   
+5  JANG S, 2021, INT J MED INFORMATICS                                                          
+6  ELYOSEPH Z, 2024, JMIR MENT HEAL                                                             
+7  XUE J, 2023, J MED INTERNET RES                                                              
+8  VAN DER SCHYFF EL, 2023, J MED INTERNET RES                                                  
+9  GOODING P, 2021, JMIR MENT HEAL                                                              
+10 KOOPS S, 2023, CNS NEUROL DISORD-DR                                                          
+11 PRAKASH AV, 2020, PAC ASIA J ASSOC INF SYST                                                  
+12 LI L, 2024, TELEMEDICINE E-HEALTH                                                            
+13 QIU H, 2024, EMNLP - CONF EMPIR METHODS NAT LANG PROCESS, FIND EMNLP                         
+14 PAVLOPOULOS A, 2024, APPL SCI                                                                
+15 ALESSA A, 2023, ACM INT CONF PROC SER                                                        
+16 PARK S, 2021, DIS - PROC ACM DES INTERACT SYST CONF: NOWHERE EVERYWHERE                      
+17 KING DR, 2023, CURR PSYCHIATRY REP                                                           
+18 CHEN Z, 2024, PROC CONF NORTH AMERICAN CHAPTER ASSOC COMPUT LINGUIST: HUM LANG TECHNOL, NAACL
+19 KOCABALLI AB, 2022, J MED INTERNET RES                                                       
+20 BERREZUETA-GUZMAN S, 2024, HEALTHCARE (BASEL)                                                
+                                  DOI  TC TCperYear    NTC
+1  10.1080/17434440.2021.2013200      388      64.7  3.726
+2  10.2196/57400                      311     103.7 12.475
+3  10.1177/20552076231183542          196      49.0  5.314
+4  10.3390/socsci13070381             166      55.3  6.659
+5  10.1016/j.ijmedinf.2021.104440     137      22.8  1.316
+6  10.2196/54369                      114      38.0  4.573
+7  10.2196/47217                      109      27.2  2.955
+8  10.2196/46448                      106      26.5  2.874
+9  10.2196/24668                      106      17.7  1.018
+10 10.2174/1871527320666211213125847  103      25.8  2.792
+11 10.17705/1pais.12201                99      14.1  2.955
+12 10.1089/tmj.2023.0313               88      29.3  3.530
+13 10.18653/v1/2024.findings-emnlp.34  76      25.3  3.049
+14 10.3390/app14199068                 75      25.0  3.008
+15 10.1145/3594806.3596572             75      18.8  2.033
+16 10.1145/3461778.3462143             72      12.0  0.691
+17 10.1007/s11920-023-01477-x          67      16.8  1.816
+18 10.18653/v1/2024.naacl-long.452     60      20.0  2.407
+19 10.2196/38525                       60      12.0  2.857
+20 10.3390/healthcare12060683          59      19.7  2.367
+
+
+Corresponding Author's Countries
+
+          Country Articles   Freq SCP MCP MCP_Ratio
+1  INDIA                15 0.1852  14   1    0.0667
+2  USA                  14 0.1728  13   1    0.0714
+3  CHINA                 7 0.0864   6   1    0.1429
+4  AUSTRALIA             6 0.0741   4   2    0.3333
+5  KOREA                 6 0.0741   3   3    0.5000
+6  GERMANY               4 0.0494   2   2    0.5000
+7  UNITED KINGDOM        4 0.0494   3   1    0.2500
+8  CANADA                3 0.0370   2   1    0.3333
+9  NETHERLANDS           3 0.0370   2   1    0.3333
+10 SPAIN                 3 0.0370   3   0    0.0000
+11 BANGLADESH            1 0.0123   1   0    0.0000
+12 BELGIUM               1 0.0123   1   0    0.0000
+13 BRAZIL                1 0.0123   1   0    0.0000
+14 BULGARIA              1 0.0123   0   1    1.0000
+15 COLOMBIA              1 0.0123   0   1    1.0000
+16 CZECH REPUBLIC        1 0.0123   1   0    0.0000
+17 EGYPT                 1 0.0123   0   1    1.0000
+18 FRANCE                1 0.0123   0   1    1.0000
+19 GREECE                1 0.0123   1   0    0.0000
+20 IRAN                  1 0.0123   0   1    1.0000
+
+
+SCP: Single Country Publications
+
+MCP: Multiple Country Publications
+
+
+Total Citations per Country
+
+     Country      Total Citations Average Article Citations
+1  USA                        810                      57.9
+2  UNITED KINGDOM             476                     119.0
+3  AUSTRALIA                  395                      65.8
+4  KOREA                      323                      53.8
+5  INDIA                      198                      13.2
+6  IRAN                       166                     166.0
+7  CHINA                      165                      23.6
+8  CANADA                     157                      52.3
+9  GERMANY                    150                      37.5
+10 NETHERLANDS                131                      43.7
+11 GREECE                      75                      75.0
+12 SPAIN                       65                      21.7
+13 JAPAN                       53                      53.0
+14 BANGLADESH                  48                      48.0
+15 EGYPT                       39                      39.0
+16 JORDAN                      32                      32.0
+17 QATAR                       32                      32.0
+18 BRAZIL                      27                      27.0
+19 BELGIUM                     11                      11.0
+20 SAUDI ARABIA                11                      11.0
+
+
+Most Relevant Sources
+
+                                                                                                                         Sources       
+1  JMIR MENTAL HEALTH                                                                                                                  
+2  LECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS)
+3  ACM INTERNATIONAL CONFERENCE PROCEEDING SERIES                                                                                      
+4  JOURNAL OF MEDICAL INTERNET RESEARCH                                                                                                
+5  15TH INTERNATIONAL CONFERENCE ON ADVANCES IN COMPUTING CONTROL AND TELECOMMUNICATION TECHNOLOGIES ACT 2024                          
+6  CEUR WORKSHOP PROCEEDINGS                                                                                                           
+7  DIGITAL HEALTH                                                                                                                      
+8  EMNLP 2024 - 2024 CONFERENCE ON EMPIRICAL METHODS IN NATURAL LANGUAGE PROCESSING FINDINGS OF EMNLP 2024                             
+9  FRONTIERS IN PSYCHIATRY                                                                                                             
+10 HEALTHCARE (SWITZERLAND)                                                                                                            
+11 PROCEEDINGS - IEEE 2024 1ST INTERNATIONAL CONFERENCE ON ADVANCES IN COMPUTING COMMUNICATION AND NETWORKING ICAC2N 2024              
+12 PROCEEDINGS OF THE ANNUAL MEETING OF THE ASSOCIATION FOR COMPUTATIONAL LINGUISTICS                                                  
+13 10TH INTERNATIONAL CONFERENCE ON ADVANCED COMPUTING AND COMMUNICATION SYSTEMS ICACCS 2024                                           
+14 2022 10TH INTERNATIONAL CONFERENCE ON INFORMATION AND COMMUNICATION TECHNOLOGY ICOICT 2022                                          
+15 2022 IEEE TECHNOLOGY AND ENGINEERING MANAGEMENT CONFERENCE (TEMSCON EUROPE)                                                         
+16 2023 14TH INTERNATIONAL CONFERENCE ON COMPUTING COMMUNICATION AND NETWORKING TECHNOLOGIES ICCCNT 2023                               
+17 2023 20TH ANNUAL INTERNATIONAL CONFERENCE ON PRIVACY SECURITY AND TRUST PST 2023                                                    
+18 2023 62ND ANNUAL CONFERENCE OF THE SOCIETY OF INSTRUMENT AND CONTROL ENGINEERS SICE 2023                                            
+19 2023 6TH IEEE INTERNATIONAL CONFERENCE ON ADVANCES IN SCIENCE AND TECHNOLOGY ICAST 2023                                             
+20 2024 15TH INTERNATIONAL CONFERENCE ON COMPUTING COMMUNICATION AND NETWORKING TECHNOLOGIES ICCCNT 2024                               
+   Articles
+1         4
+2         4
+3         3
+4         3
+5         2
+6         2
+7         2
+8         2
+9         2
+10        2
+11        2
+12        2
+13        1
+14        1
+15        1
+16        1
+17        1
+18        1
+19        1
+20        1
+
+
+Most Relevant Keywords
+
+      Author Keywords (DE)      Articles              Keywords-Plus (ID)     Articles
+1  ARTIFICIAL INTELLIGENCE            35 MENTAL HEALTH                             67
+2  MENTAL HEALTH                      35 CHATBOTS                                  36
+3  CHATBOTS                           30 LANGUAGE MODELS                           29
+4  LARGE LANGUAGE MODELS              23 ARTIFICIAL INTELLIGENCE                   24
+5  MACHINE LEARNING                   22 HUMANS                                    22
+6  NATURAL LANGUAGE PROCESSING        21 LARGE LANGUAGE MODELS                     22
+7  DEPRESSION                         15 ELECTRONIC HEALTH RECORD                  21
+8  CONVERSATIONAL AGENTS              13 MACHINE LEARNING                          20
+9  ANXIETY                             7 NATURAL LANGUAGE PROCESSING               15
+10 CHATGPT                             6 NATURAL LANGUAGES                         15
+11 ETHICS                              6 WELL-BEING                                15
+12 COGNITIVE BEHAVIORAL THERAPY        5 DEPRESSION                                13
+13 DEEP LEARNING                       5 DIAGNOSIS                                 13
+14 HEALTHCARE                          5 LANGUAGE PROCESSING                       13
+15 BERT                                4 ADVERSARIAL MACHINE LEARNING              12
+16 MENTAL HEALTH CHATBOTS              4 NATURAL LANGUAGE PROCESSING SYSTEMS       12
+17 PRIVACY                             4 ARTICLE                                   11
+18 SENTIMENT ANALYSIS                  4 DATA PRIVACY                              11
+19 DIGITAL MENTAL HEALTH               3 FEDERATED LEARNING                        11
+20 EMOTION DETECTION                   3 HEALTHCARE                                11
+

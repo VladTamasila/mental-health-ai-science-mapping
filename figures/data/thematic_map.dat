@@ -1,0 +1,9 @@
+x;y;freq;cluster;w1;w2;w3
+1.5;-2.5;93;1;artificial intelligence;mental health;ethics
+2.5;0.5;103;2;chatbots;machine learning;natural language processing
+0.5;-1.5;47;3;large language models;chatgpt;cognitive behavioral therapy
+3.5;2.5;38;4;depression;healthcare;deep learning
+-0.5;-3.5;18;5;conversational agents;mental health care;personality-adaptive conversational agents
+-1.5;1.5;24;6;anxiety;mental health chatbots;digital mental health
+-2.5;3.5;10;7;bert;federated learning;social media
+-3.5;-0.5;9;8;privacy;well-being;continuous learning

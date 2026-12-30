@@ -1,0 +1,70 @@
+id,doi,decision,reason
+WOS:001308534900015,10.1109/ICDH62654.2024.00027,excluded E1,same decision as in the Scopus screening
+WOS:001156157700001,10.1007/s10439-024-03454-8,included,LLMs and conversational systems in healthcare; postpartum depression is one of the two use cases
+WOS:001374787600004,10.7717/peerj-cs.2395,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001176840500001,10.2196/54369,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001367911600001,10.1016/j.jad.2024.11.052,excluded E4,published in 2025 (early access November 2024)
+WOS:001372752700001,10.5080/u27604,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001348165300001,10.1192/bjp.2024.134,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001344635600002,10.2196/57400,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000899971800001,10.1109/ACCESS.2022.3223049,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001385354900003,10.2196/66648,excluded E1,same decision as in the Scopus screening
+WOS:001368270000001,10.2196/55067,included,review of NLP methods for depression screening
+WOS:001307848400023,10.1007/978-3-031-70566-3_23,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001307370500001,10.2196/58726,excluded E1,same decision as in the Scopus screening
+WOS:001516375900452,,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001118367200001,10.1080/0144929X.2023.2286528,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001192945000001,10.3390/healthcare12060683,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001332189100001,10.3390/app14199068,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001103200200004,10.1109/SBAC-PADW60351.2023.00014,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001391786802014,,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001511154400034,,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001322658600148,10.1145/3675094.3678377,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001267536200001,10.1016/j.patter.2024.100990,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001378237103036,,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000842375700101,10.1145/3410530.3414372,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001162312500001,10.1002/hsr2.1912,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000933684800002,10.2174/1871527320666211213125847,included,review of computational speech and language analysis for detecting depression
+WOS:000672599802051,,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000780601200001,10.3390/su14073832,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001328767900001,10.1177/20552076241286133,included,conversational agent for the self-management of PTSD
+WOS:000546552800001,10.17705/1pais.12201,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001124478300108,10.1145/3594806.3596572,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001693080900021,10.1007/978-3-031-18697-4_21,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000967733500001,10.2196/38525,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001270693400010,10.1145/3640794.3665540,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000736799100001,10.1080/17434440.2021.2013200,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000765484500015,10.2196/28686,excluded E1,smart speakers for health in general; mental health is not the application domain
+WOS:001146576200006,10.2196/47217,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000674845400001,10.1002/mar.21548,excluded E1,marketing: creepiness of chatbots and consumer loyalty
+WOS:000747486000067,10.1145/3461778.3462143,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001112185900015,10.1162/daed_a_02040,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000854073700027,10.2196/27654,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001277674700001,10.3390/socsci13070381,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001382849400001,10.1080/15398285.2024.2442374,excluded E4,published in 2025 (early access December 2024)
+WOS:001138250800108,10.23919/SICE59929.2023.10354236,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001336270700008,10.1097/CIN.0000000000001155,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001108746000010,10.1109/PST58708.2023.10320174,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001124478300118,10.1145/3594806.3596589,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001140181600001,10.1089/tmj.2023.0313,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001549714800006,10.1007/978-3-031-25581-6_6,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001297807000171,10.23919/SpliTech61897.2024.10612516,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001278974600001,10.1177/02537176241260819,excluded E4,published in 2025 (early access July 2024)
+WOS:001011268400001,10.1177/20552076231183542,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001440434400224,10.1109/TENSYMP61132.2024.10752315,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001288614700002,10.1007/978-3-031-60012-8_2,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000662264800001,10.2196/24668,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000851402000025,10.1109/TEMSCONEUROPE54743.2022.9801962,included,AI chatbots in mental-health public services: review and research agenda
+WOS:001379682900001,10.2196/64488,excluded E2,same decision as in the Scopus screening
+WOS:000978709500001,10.1057/s41264-023-00230-y,excluded E1,same decision as in the Scopus screening
+WOS:001311935700001,10.1080/08874417.2024.2401991,excluded E4,published in 2026 (early access September 2024)
+WOS:001435674300003,10.1080/00332747.2023.2291945,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000518623400005,10.7759/cureus.7202,included,"ethical code for emotional AI services for mental-health support (privacy, user safety)"
+WOS:001330989500001,10.1016/j.chb.2024.108460,excluded E1,risk communication on climate change; AI chatbots as an information channel (also published in 2025)
+WOS:001339256500017,10.1007/978-981-97-4402-2_16,excluded E2,same decision as in the Scopus screening
+WOS:001139260600001,10.3390/healthcare12010062,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001154066400001,10.3389/fpsyt.2023.1321265,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001319025500001,10.1016/j.heliyon.2024.e37238,excluded E1,language education (and the article was retracted)
+WOS:001770654500001,10.1016/j.heliyon.2024.e40925,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:001143125100018,10.1145/3523150.3523168,duplicate,already in the Scopus corpus; the Scopus record is kept
+WOS:000758752400018,10.1007/978-3-030-90885-0_18,duplicate,already in the Scopus corpus; the Scopus record is kept

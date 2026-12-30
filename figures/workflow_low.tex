@@ -1,0 +1,56 @@
+\begin{tikzpicture}[font=\scriptsize, node distance=3.2mm,
+  box/.style={draw=#1!80!black, fill=white, rounded corners=1.5pt, text width=2.08cm, align=flush center, minimum height=8.5mm, inner sep=2pt},
+  side/.style={draw=black!55, fill=black!6, rounded corners=1.5pt, text width=2.08cm, align=flush center, minimum height=8.5mm, inner sep=2pt},
+  group/.style={draw=#1!70, densely dashed, rounded corners=3pt, inner sep=3pt, fill=#1!18},
+  frame/.style={draw=#1, fill=#1!8, line width=0.9pt, rounded corners=4pt, inner sep=5pt},
+  title/.style={font=\footnotesize\bfseries, text=#1!70!black, anchor=south west},
+  a/.style={-{Stealth[length=1.6mm]}, line width=0.6pt}]
+% (a) collection and screening
+\node[box=cl1] (s) {Scopus,\\1 Dec 2026:\\\textbf{154 records}};
+\node[box=cl1, right=4mm of s] (st) {Title and abstract\\screening};
+\node[box=cl1, right=4mm of st] (sk) {\textbf{112 kept}};
+\node[side, above=of st] (sx) {42 excluded:\\E1 34, E2 7,\\E3 1};
+\node[box=cl1, below=13mm of s] (w) {Web of Science,\\9 Dec 2026:\\\textbf{69 records}};
+\node[box=cl1, right=4mm of w] (wt) {Match by DOI,\\then by title};
+\node[box=cl1, right=4mm of wt] (wk) {14 new records,\\screened:\\\textbf{6 kept}};
+\node[side, below=of wt] (wd) {55 already in the\\Scopus export};
+\node[side, below=of wk] (wx) {8 excluded:\\E1 4, E4 4};
+\node[box=cl1, right=5mm of $(sk.east)!0.5!(wk.east)$] (m) {One table with\\Scopus columns\\\textbf{118 documents}};
+\draw[a] (s)--(st); \draw[a] (st)--(sk); \draw[a] (st)--(sx); \draw[a] (w)--(wt); \draw[a] (wt)--(wk); \draw[a] (wt)--(wd); \draw[a] (wk)--(wx);
+\draw[a] (sk.east) -| (m.north); \draw[a] (wk.east) -| (m.south);
+\begin{scope}[on background layer]
+  \node[frame=cl1, fit=(s)(sx)(wd)(wx)(m)] (fa) {};
+  \node[group=cl1, fit=(s)(st)(sk)] {}; \node[group=cl1, fit=(w)(wt)(wk)] {};
+\end{scope}
+\node[title=cl1] at (fa.north west) {(a) Collection and screening};
+% (b) OpenRefine
+\node[box=cl2, right=8mm of fa.north east, anchor=north west, yshift=-2mm] (o1) {Split cells\\at ``;''};
+\node[box=cl2, below=of o1] (o2) {Trim, lower case};
+\node[box=cl2, right=4mm of o1] (o3) {Cluster: key\\collision,\\fingerprint};
+\node[box=cl2, below=of o3] (o4) {Text facet: \\synonyms,\\translations};
+\node[box=cl2, below=of o4] (o5) {Join cells: one\\row per document};
+\node[side, below=of o5] (o6) {Curated CSV,\\history\\(83 steps)};
+\node[side, below=8mm of o2] (o7) {Author keywords,\\index keywords,\\authors,\\affiliations};
+\draw[a] (o1)--(o2); \draw[a] (o2.east)--++(2mm,0)|-(o3.west); \draw[a] (o3)--(o4); \draw[a] (o4)--(o5); \draw[a] (o5)--(o6);
+\node[font=\scriptsize\itshape, above=0mm of o7] (oo) {fields:};
+\begin{scope}[on background layer]
+  \node[frame=cl2, fit=(o1)(o3)(o6)(o7)] (fb) {}; \node[group=cl2, fit=(o3)(o4)] {};
+\end{scope}
+\node[title=cl2] at (fb.north west) {(b) Curation in OpenRefine};
+% (c) analysis
+\coordinate (c0) at ($(fa.south west)+(0,-19mm)$);
+\node[box=cl3, anchor=west, xshift=5pt, yshift=-9mm, text width=2.35cm] (r1) at (c0) {\texttt{01\_refined\_}\\\texttt{to\_text.R}};
+\node[box=cl3, right=9mm of r1] (r2) {\texttt{convert2df()}\\118 documents};
+\node[box=cl3, right=11mm of r2, yshift=7mm, text width=3.6cm] (g1) {118 documents: overview, countries, co-word network, thematic maps, evolution};
+\node[box=cl3, right=11mm of r2, yshift=-7mm, text width=3.6cm] (g2) {112 Scopus documents: co-citation, historiograph, coupling};
+\node[box=cl3, text width=2.35cm] (r3) at ($(r2)+(80mm,0)$) {\texttt{03\_figure\_}\\\texttt{data.R}};
+\node[box=cl5] (r4) at ($(r3)+(31mm,0)$) {TikZ, pgfplots\\templates};
+\draw[a] (r1)--node[above]{\texttt{.txt}}(r2);
+\begin{scope}[on background layer]
+  \node[frame=cl3, fit=(r1)(g1)(g2)(r3)(r4)] (fc) {}; \node[group=cl3, fit=(g1)(g2)] (gg) {};
+\end{scope}
+\draw[a] (r2)--(gg.west|-r2); \draw[a] (gg.east|-r3)--node[above]{\texttt{.csv}}(r3); \draw[a] (r3)--node[above]{\texttt{.dat}}(r4);
+\node[title=cl3] (tc) at (fc.north west) {(c) Conversion, analysis (\texttt{02\_analysis.R}) and figures};
+\draw[a, line width=1pt] (m.east) -- (fb.west|-m.east);
+\draw[a, line width=1pt] (fb.south) -- node[right, pos=0.45] {\texttt{.csv}} (fb.south|-fc.north);
+\end{tikzpicture}

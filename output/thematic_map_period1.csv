@@ -1,0 +1,30 @@
+"groups","words","name_full","n","centrality","density","rcentrality","rdensity","name","color","freq","fuzzy_cardinality"
+1,"chatbots 23.6
+cognitive behavioral therapy 11.4
+mental health 11.4
+privacy 7.4
+user experience 7.1","chatbots
+cognitive behavioral therapy
+mental health",5,1.23174603174603,55.0793650793651,5,1,"chatbots","#E41A1C80",17,5.498365073949
+2,"artificial intelligence 32.6
+ethics 13
+digital mental health 12.6","artificial intelligence
+ethics
+digital mental health",3,1,58.3333333333333,4,2,"artificial intelligence","#377EB880",10,3.99062414140385
+3,"conversational agents 30.5
+mental health care 13.4
+personality-adaptive conversational agents 13.4","conversational agents
+mental health care
+personality-adaptive conversational agents",3,0.433333333333333,70,2,4,"conversational agents","#4DAF4A80",9,4.10861655790451
+4,"depression 16.3
+mobile phone 13.3
+thematic analysis 12.5
+anxiety 12.3
+mental health chatbots 10.3","depression
+mobile phone
+thematic analysis",5,0.111111111111111,80,1,5,"depression","#984EA380",11,4.46624793245031
+5,"machine learning 22.2
+natural language processing 21.5
+dialogflow 15.1","machine learning
+natural language processing
+dialogflow",3,0.666666666666667,68.5185185185185,3,3,"machine learning","#FF7F0080",8,2.93614629429233

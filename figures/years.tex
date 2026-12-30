@@ -1,0 +1,9 @@
+\begin{tikzpicture}
+\begin{axis}[width=0.95\columnwidth, height=4.2cm, ybar, bar width=14pt, ymin=0, ymax=82,
+  xtick=data, xticklabel style={/pgf/number format/1000 sep=}, enlarge x limits=0.15,
+  nodes near coords, nodes near coords style={font=\footnotesize},
+  ylabel={Documents}, ylabel style={font=\footnotesize}, tick label style={font=\footnotesize},
+  axis x line*=bottom, axis y line*=left, ymajorgrids, grid style={black!12}]
+\addplot[fill=cl1!75, draw=none] table[col sep=semicolon, x=year, y=documents] {\figdata/years.dat};
+\end{axis}
+\end{tikzpicture}
