@@ -1,6 +1,0 @@
-# Runs the whole pipeline. Open mra-science-mapping.Rproj in RStudio, then: source("run_all.R")
-source("R/01_refined_to_text.R", encoding = "UTF-8")
-source("R/02_analysis.R", encoding = "UTF-8")
-source("R/03_figure_data.R", encoding = "UTF-8")
-zip_ok <- utils::zip("output.zip", c("output", "figures/data"), flags = "-rq")
-cat("Done. Results are in output/, figures/data/ and output.zip\n")
