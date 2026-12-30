@@ -1,0 +1,7 @@
+x;y;freq;cluster;w1;w2;w3
+0.5;-2.5;95;1;mental health;artificial intelligence;conversational agents
+-0.5;-0.5;31;2;chatbots;speech recognition;beck's depression inventory-ii
+2.5;-1.5;87;3;large language models;machine learning;natural language processing
+1.5;0.5;32;4;depression;deep learning;healthcare
+-1.5;2.5;10;7;bert;federated learning;social media
+-2.5;1.5;8;8;privacy;mental health chatbots;well-being

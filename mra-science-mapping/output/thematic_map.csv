@@ -1,0 +1,73 @@
+"groups","words","name_full","n","centrality","density","rcentrality","rdensity","name","color","freq","fuzzy_cardinality"
+1,"artificial intelligence 19.8
+mental health 19.7
+ethics 4
+health 2.7
+education 1.9
+mental 1.9
+suicide 1.7
+psychiatry 1.5
+healthcare technology 1.4
+generative ai 1.2","artificial intelligence
+mental health
+ethics",11,0.978281021945618,50.0896722325294,6,2,"artificial intelligence","#E41A1C80",93,23.3519352900245
+2,"chatbots 15.5
+machine learning 11.6
+natural language processing 11.1
+sentiment analysis 2.9
+speech recognition 2.7
+ensemble learning 2.3
+natural language understanding 2.3
+beck's depression inventory-ii 2
+virtual reality 1.9
+dialogflow 1.7","chatbots
+machine learning
+natural language processing",16,0.982701435900194,59.90147005772,7,5,"chatbots","#377EB880",103,23.1160693217827
+3,"large language models 25.3
+chatgpt 7.3
+cognitive behavioral therapy 5.9
+emotion detection 3.8
+empathy 3.1
+mistral 2.9
+algorithms 2.8
+attention-deficit/hyperactivity disorder 2.6
+loneliness 2.4","large language models
+chatgpt
+cognitive behavioral therapy",9,0.852417510026206,50.1127214170693,5,3,"large language models","#4DAF4A80",47,18.1413965029686
+4,"depression 20.9
+healthcare 7.9
+deep learning 7.6
+symptoms 5.3
+biomedical 4.1
+fine-tuning 4.1
+transfer learning 3.6
+stress management 2.9
+reddit 2.8","depression
+healthcare
+deep learning",9,1.28962148962149,73.2592592592593,8,7,"depression","#984EA380",38,11.0219275961423
+5,"conversational agents 37
+mental health care 9.2
+personality-adaptive conversational agents 6.2","conversational agents
+mental health care
+personality-adaptive conversational agents",3,0.549206349206349,46.5811965811966,4,1,"conversational agents","#FF7F0080",18,7.54997951242118
+6,"anxiety 15.6
+mental health chatbots 8.9
+digital mental health 6.8
+mobile phone 5.4
+thematic analysis 5.2
+topic modeling 5.1
+utaut 4.9
+ai chatbots 4.7","anxiety
+mental health chatbots
+digital mental health",8,0.305357142857143,62.5,3,6,"anxiety","#A6562880",24,10.5850480483688
+7,"bert 20.9
+federated learning 11.1
+social media 11.1
+transformers 10.9","bert
+federated learning
+social media",4,0.166666666666667,81.25,2,8,"bert","#F781BF80",10,4.68728648294793
+8,"privacy 23
+well-being 17.4
+continuous learning 11.9","privacy
+well-being
+continuous learning",3,0,52.7777777777778,1,4,"privacy","#99999980",9,5.54635724534399

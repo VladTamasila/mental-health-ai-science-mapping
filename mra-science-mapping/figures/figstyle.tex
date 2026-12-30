@@ -1,0 +1,30 @@
+% Shared style and helpers of all figures. Requires tikz, pgfplots, pgfplotstable.
+\usetikzlibrary{arrows.meta,positioning,calc,fit,backgrounds,shapes.geometric}
+\providecommand{\figdata}{figures/data}
+% one colour per cluster (0 = link between two clusters)
+\definecolor{cl0}{HTML}{8A8A8A}\definecolor{cl1}{HTML}{0072B2}\definecolor{cl2}{HTML}{E69F00}
+\definecolor{cl3}{HTML}{009E73}\definecolor{cl4}{HTML}{8A7A00}\definecolor{cl5}{HTML}{CC79A7}
+\definecolor{cl6}{HTML}{56B4E9}\definecolor{cl7}{HTML}{8C564B}\definecolor{cl8}{HTML}{C1121F}
+% \eachrow{file}{code}: runs the code for every row; \get{column}{\macro} reads a cell
+\newcommand{\eachrow}[2]{%
+  \pgfplotstableread[col sep=semicolon]{\figdata/#1.dat}\figtable
+  \pgfplotstablegetrowsof{\figtable}\pgfmathtruncatemacro\lastrow{\pgfplotsretval-1}%
+  \foreach \row in {0,...,\lastrow}{#2}}
+\newcommand{\get}[2]{\pgfplotstablegetelem{\row}{#1}\of{\figtable}\let#2\pgfplotsretval}
+% a label anchored at its west side is placed on the east side of its node, and so on
+\makeatletter
+\@namedef{opp@west}{east}\@namedef{opp@east}{west}\@namedef{opp@north}{south}\@namedef{opp@south}{north}\@namedef{opp@north west}{south east}\@namedef{opp@north east}{south west}\@namedef{opp@south west}{north east}\@namedef{opp@south east}{north west}
+% \network{name}{x scale}{y scale}{node scale}: draws <name>_edges.dat and <name>_nodes.dat
+\newcommand{\network}[4]{%
+  \begin{scope}[x=#2,y=#3]
+  \eachrow{#1_edges}{\get{x1}\xa\get{y1}\ya\get{x2}\xb\get{y2}\yb\get{weight}\w\get{cluster}\c
+    \pgfmathsetmacro\lw{0.25+0.22*\w}
+    \draw[cl\c, line width=\lw pt, opacity=0.45] (\xa,\ya) -- (\xb,\yb);}
+  \eachrow{#1_nodes}{\get{x}\xa\get{y}\ya\get{size}\s\get{cluster}\c\get{anchor}\an\get{label}\lb
+    \pgfmathsetmacro\d{#4*sqrt(\s)}
+    \node[circle, fill=cl\c, draw=white, line width=0.4pt, inner sep=0pt, minimum size=\d mm] (n\row) at (\xa,\ya) {};
+    \edef\side{\csname opp@\an\endcsname}
+    \node[font=\networkfont, inner sep=1pt, anchor=\an] at (n\row.\side) {\lb};}
+  \end{scope}}
+\newcommand{\networkfont}{\scriptsize}
+\makeatother

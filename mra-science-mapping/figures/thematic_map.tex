@@ -1,0 +1,19 @@
+% \thememap{data file}{width}{height}{half range of x}{half range of y}{bubble scale}{font}
+\newcommand{\thememap}[7]{%
+\begin{tikzpicture}[x=#2/(2*#4), y=#3/(2*#5), font=#7]
+  \fill[black!2] (-#4,-#5) rectangle (#4,#5);
+  \draw[black!45, densely dashed] (0,-#5) -- (0,#5) (-#4,0) -- (#4,0);
+  \draw[black!60] (-#4,#5) |- (#4,-#5);
+  \begin{scope}[text=black!50, inner sep=3pt]
+    \node[anchor=north west] at (-#4,#5) {Niche themes};
+    \node[anchor=north east] at (#4,#5) {Motor themes};
+    \node[anchor=south west, align=left] at (-#4,-#5) {Emerging or\\declining themes};
+    \node[anchor=south east] at (#4,-#5) {Basic themes};
+  \end{scope}
+  \node[anchor=north] at (0,-#5) {Centrality (rank)};
+  \node[rotate=90, anchor=south] at (-#4,0) {Density (rank)};
+  \eachrow{#1}{\get{x}\xa\get{y}\ya\get{freq}\f\get{cluster}\c\get{w1}\wa\get{w2}\wb\get{w3}\wc
+    \pgfmathsetmacro\d{#6*sqrt(\f)}
+    \node[circle, fill=cl\c, fill opacity=0.35, draw=cl\c, inner sep=0pt, minimum size=\d mm] at (\xa,\ya) {};
+    \node[align=center, inner sep=0pt] at (\xa,\ya) {\textbf{\wa}\\\wb\\\wc};}
+\end{tikzpicture}}

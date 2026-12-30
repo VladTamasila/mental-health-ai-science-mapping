@@ -1,0 +1,69 @@
+"from","to","num","width","color","lty","curved"
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","inkster b. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fulmer r. ",7,1,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","kretzschmar k. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","kretzschmar k. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","kretzschmar k. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","nadarzynski t. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","nadarzynski t. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","nadarzynski t. ",3,0.428571428571429,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","d'alfonso s. 2020-1",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","d'alfonso s. 2020-1",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","vaidyam a.n. 2019",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","vaidyam a.n. 2019",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","abd-alrazaq a.a. 2021-1",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","abd-alrazaq a.a. 2021-1",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","abd-alrazaq a.a. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","abd-alrazaq a.a. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","doraiswamy p.m. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","doraiswamy p.m. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fiske a. 2019",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","fiske a. 2019",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","gerke s. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","gerke s. 2020",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","hamilton a.b. 2019",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","hamilton a.b. 2019",2,0.285714285714286,"#E41A1C40",1,FALSE
+"fitzpatrick k.k. ","ho a. 2018",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fitzpatrick k.k. ","ho a. 2018",2,0.285714285714286,"#B3B3B340",5,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","fulmer r. ",6,0.857142857142857,"#377EB840",1,FALSE
+"inkster b. ","depressive disorder (depression). ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"inkster b. ","depressive disorder (depression). ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"inkster b. ","kretzschmar k. ",2,0.285714285714286,"#377EB840",1,FALSE
+"inkster b. ","kretzschmar k. ",2,0.285714285714286,"#377EB840",1,FALSE
+"fulmer r. ","kretzschmar k. ",4,0.571428571428571,"#377EB840",1,FALSE
+"fulmer r. ","kretzschmar k. ",4,0.571428571428571,"#377EB840",1,FALSE
+"fulmer r. ","kretzschmar k. ",4,0.571428571428571,"#377EB840",1,FALSE
+"fulmer r. ","kretzschmar k. ",4,0.571428571428571,"#377EB840",1,FALSE
+"fulmer r. ","nadarzynski t. ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fulmer r. ","nadarzynski t. ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"fulmer r. ","vigo d. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"fulmer r. ","vigo d. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"fulmer r. ","hengstler m. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"fulmer r. ","hengstler m. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"kretzschmar k. ","nadarzynski t. ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"kretzschmar k. ","nadarzynski t. ",2,0.285714285714286,"#B3B3B340",5,FALSE
+"abd-alrazaq a.a. 2019-1","denecke k. 2022",2,0.285714285714286,"#984EA340",1,FALSE
+"abd-alrazaq a.a. 2019-1","denecke k. 2022",2,0.285714285714286,"#984EA340",1,FALSE
+"abd-alrazaq aa alajlani m ali n denecke k bewick bm househ m. 2021","abd-alrazaq aa rababeh a alajlani m bewick bm househ m. 2020",2,0.285714285714286,"#FF7F0040",1,FALSE
+"abd-alrazaq aa alajlani m ali n denecke k bewick bm househ m. 2021","abd-alrazaq aa rababeh a alajlani m bewick bm househ m. 2020",2,0.285714285714286,"#FF7F0040",1,FALSE
+"vigo d. 2016","hengstler m. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"vigo d. 2016","hengstler m. 2016",2,0.285714285714286,"#377EB840",1,FALSE
+"bai yuntao kadavath saurav kundu sandipan askell amanda kernion jackson jones andy chen anna goldie anna mirhoseini azalia mckinnon cameron constitutional ai: harmlessness from ai feedback (2022). 2022","chen siyuan wu mengyue zhu kenny q lan kunyao zhang zhiling cui lyuchun llmempowered chatbots for psychiatrist and patient simulation: application and evaluation (2023). 2023",2,0.285714285714286,"#A6562840",1,FALSE
+"bai yuntao kadavath saurav kundu sandipan askell amanda kernion jackson jones andy chen anna goldie anna mirhoseini azalia mckinnon cameron constitutional ai: harmlessness from ai feedback (2022). 2022","chen siyuan wu mengyue zhu kenny q lan kunyao zhang zhiling cui lyuchun llmempowered chatbots for psychiatrist and patient simulation: application and evaluation (2023). 2023",2,0.285714285714286,"#A6562840",1,FALSE

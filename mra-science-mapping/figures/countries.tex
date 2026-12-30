@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+\begin{axis}[width=0.95\columnwidth, height=5.4cm, xmin=0, xmax=34, ymin=0, ymax=125,
+  xlabel={Documents}, ylabel={Citations per document}, label style={font=\footnotesize},
+  tick label style={font=\footnotesize}, axis x line*=bottom, axis y line*=left, grid=major, grid style={black!12},
+  visualization depends on={value \thisrow{country}\as\country},
+  visualization depends on={value \thisrow{anchor}\as\labelanchor}]
+\addplot[only marks, mark=*, mark size=2.2pt, color=cl1, nodes near coords={\country},
+  every node near coord/.append style={font=\scriptsize, text=black, inner sep=2.5pt, anchor=\labelanchor}]
+  table[col sep=semicolon, x=documents, y=per_document] {\figdata/countries.dat};
+\end{axis}
+\end{tikzpicture}
